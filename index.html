@@ -3,115 +3,338 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>நன்கொடை | மஸ்ஜிதுர் ரஹீம் ஜும்ஆ பள்ளிவாசல் & மதரஸத்துந் நூர், மேலப்பாளையம்</title>
 <meta name="description" content="மேலப்பாளையம் மஸ்ஜிதுர் ரஹீம் ஜும்ஆ பள்ளிவாசல் மற்றும் மதரஸத்துந் நூர் வளர்ச்சிக்கு UPI மூலம் நன்கொடை அளிக்கலாம்.">
 <meta name="theme-color" content="#04173a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--navy:#04173a;--navy2:#0d2a5c;--gold:#f4c542;--red:#c4122f;--paper:#fff;--ground:#eef2f8;--ink:#12203a;--soft:#4b5b78;--line:#d3dcea;--ok:#0b6b3a}
+/* --b is the base text size; the script picks the largest one that fits the screen */
+:root{--b:14px;--navy:#04173a;--gold:#f4c542;--ink:#14213d;--soft:#55617a;--line:#e3e8f1}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.7 "Noto Sans Tamil","Nirmala UI","Tamil Sangam MN","Latha",system-ui,sans-serif}
-h1,h2,p,ol,ul,dl,dd{margin:0}
-.en{font-family:system-ui,"Segoe UI",Roboto,sans-serif;color:var(--soft);font-size:15px;line-height:1.55}
-header{background:var(--navy);color:#fff;text-align:center;padding:28px 16px 56px;border-bottom:3px solid var(--gold)}
-h1{color:var(--gold);font-size:clamp(22px,6vw,36px);line-height:1.4;font-weight:700;text-wrap:balance}
-header p{font-size:16px;margin-top:4px}
-header .en{color:#c9d5ec}
-main{max-width:1000px;margin:0 auto;padding:0 16px 40px;display:grid;gap:24px}
-.pay{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-top:-32px;padding:0 20px 24px;text-align:center;box-shadow:0 8px 24px rgba(4,23,58,.12)}
-.ribbon{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:18px;padding:7px 26px;margin-top:-20px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,10px 100%)}
-.qr{display:block;width:min(292px,100%);height:auto;margin:10px auto 0}
-.name{font:600 14px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;margin:2px auto 14px;max-width:320px}
-.upi{border:2px dashed var(--navy2);border-radius:10px;padding:10px 8px;font:700 clamp(17px,5.2vw,22px)/1.4 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
-.btns{display:grid;gap:10px;margin-top:14px}
-.b{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-family:inherit;font-weight:700;font-size:17px;line-height:1.3;padding:8px 14px;text-decoration:none;cursor:pointer}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#f6f8fc;color:var(--ink);font:500 var(--b)/1.4 "Anek Tamil","Noto Sans Tamil","Nirmala UI","Tamil Sangam MN",system-ui,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+.one,.nb{white-space:nowrap}
+.d{display:none}
+header{background:var(--navy);color:#fff;text-align:center;padding:.7em 14px .6em;line-height:1.3}
+h1{color:var(--gold);font-size:1.55em;line-height:1.3;font-weight:700}
+.sub{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:2px}
+#lang{position:relative;flex:none;background:rgba(255,255,255,.12);color:#fff;border:1.5px solid var(--gold);border-radius:999px;padding:3px 14px 2px;font:700 14px/1.35 inherit;font-family:inherit;cursor:pointer}
+#lang::after{content:"";position:absolute;inset:-9px -8px}
+#lang:hover{background:rgba(255,255,255,.25)}
+header p{font-size:1em;color:#d5def0}
+main{flex:1;width:100%;max-width:620px;margin:0 auto;padding:.8em 14px;display:flex;flex-direction:column;justify-content:space-between;gap:.75em}
+.head{text-align:center}
+.head h2{font-size:1.6em;line-height:1.3;font-weight:800;color:#b3122b}
+.head p{color:var(--soft);font-size:1.02em}
+/* number cards */
+.work h3{font-size:1.15em;line-height:1.3;font-weight:700;color:var(--navy);text-align:center;margin-bottom:.4em}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.tiles li{grid-column:span 2;border-radius:14px;padding:.65em .4em .6em;text-align:center;color:#fff;font-weight:600;font-size:.9em;line-height:1.25;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.tiles li:nth-child(n+4){grid-column:span 3}
+.tiles b{font-size:1.75em;line-height:1.1;font-weight:800;white-space:nowrap;margin-bottom:.1em}
+.tiles svg{width:1.9em;height:1.9em;margin-bottom:.2em}
+.c1{background:#0f766e}.c2{background:#4338ca}.c3{background:#be185d}.c4{background:#c2410c}.c5{background:#15803d}
+/* payment card */
+.pay{background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(20,33,61,.1);padding:10px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}
+.qr{display:block;width:calc(var(--b)*11.6);height:auto}
+.act{display:grid;gap:7px;min-width:0}
+.upi{background:#eef2fb;border-radius:10px;padding:.5em 2px;text-align:center;font:700 1.05em/1.3 ui-monospace,Consolas,Menlo,monospace;color:var(--navy);user-select:all;-webkit-user-select:all;overflow:hidden}
+.b{display:flex;align-items:center;justify-content:center;text-align:center;min-height:40px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-family:inherit;font-weight:700;font-size:1.08em;line-height:1.2;padding:4px 8px;text-decoration:none;cursor:pointer}
 .b.main{background:var(--navy);color:#fff}
-.b:hover{background:#e6edf9}.b.main:hover{background:var(--navy2)}
-.b:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.msg{min-height:26px;margin-top:8px;color:var(--ok);font-weight:700;font-size:16px}
-.info{display:grid;gap:26px;align-content:start}
-h2{font-size:21px;line-height:1.45;margin-bottom:8px;color:var(--navy)}
-ol,ul{padding-left:24px}li{margin:5px 0}
-.check{border-left:4px solid var(--gold);background:#fff9e6;padding:14px 16px}
-footer{background:var(--navy);color:#dfe7f6;padding:26px 16px 32px;text-align:center;font-size:15px}
+.b:hover{background:#eef2fb}.b.main:hover{background:#12305f}
+.link{background:none;justify-self:center;border:0;color:#1d4ed8;font:600 1em/1.3 inherit;font-family:inherit;text-decoration:underline;text-underline-offset:3px;text-align:center;padding:5px;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.check{background:#fff3cd;border-radius:14px;padding:.5em .9em;text-align:center;color:#5a3b00;line-height:1.4}
+.check strong{color:#3b2600;font-weight:700}
+footer{background:var(--navy);color:#c4cfe4;padding:.6em 14px .7em;text-align:center;font-size:.86em;line-height:1.4}
 footer a{color:var(--gold)}
-footer p+p{margin-top:8px}
+/* steps: a panel that opens on phones, always visible on desktop */
+.how{position:fixed;inset:0;z-index:5;background:rgba(4,14,36,.6);display:none;align-items:flex-end;justify-content:center}
+.how.open{display:flex}
+.panel{background:#fff;width:100%;max-width:620px;max-height:100%;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px 18px;font-size:16px}
+.ok{background:#dcfce7;color:#14532d;border-radius:12px;padding:10px;text-align:center;font-weight:700;margin-bottom:14px}
+.panel h3{font-size:1.3em;line-height:1.3;font-weight:800;color:var(--navy);margin-bottom:10px}
+.panel li{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px}
+.panel i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font:700 14px/26px system-ui,sans-serif;text-align:center}
+.panel li>div{flex:1;min-width:0}
+.apps{display:grid;gap:6px;margin-top:6px}
+.apps span{display:flex;justify-content:space-between;gap:8px;background:#eef2fb;border-radius:10px;padding:7px 12px}
+.apps b{color:var(--navy)}
+.panel .b{width:100%}
+.b.d{display:none}.b.wa{background:#15803d;border-color:#15803d;color:#fff}.b.wa:hover{background:#116832}
+.b svg{width:1.25em;height:1.25em;margin-right:.4em;flex:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rec .duo{grid-template-columns:.55fr 1fr}
+.f{display:block;margin-bottom:11px;font-weight:600}
+.f input{display:block;width:100%;height:46px;margin-top:3px;border:1.5px solid #8b97ad;border-radius:10px;padding:0 12px;background:#fff;color:var(--ink);font:500 16px/1.2 inherit;font-family:inherit}
+.f input[aria-invalid=true]{border-color:#b3122b;background:#fff5f6}
+.f small{display:block;font-size:14px;line-height:1.35;font-weight:500;color:var(--soft);margin-top:3px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair input{min-width:0;-webkit-appearance:none;appearance:none}
+.err{color:#b3122b;font-weight:600;margin-bottom:8px}
+.note{font-size:14.5px;line-height:1.4;color:var(--soft);margin-bottom:12px}
+/* bank account: a panel on phones, always visible on desktop */
+.rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 12px;align-items:center;margin-bottom:14px}
+.rows dt{color:var(--soft);font-weight:500;white-space:nowrap;font-size:.94em}
+.rows dd{margin:0;color:var(--navy);font-weight:700;line-height:1.3}
+.rows dd.w{grid-column:2/4;font-size:min(1em,3.7vw)}
+@media(max-width:899px) and (max-height:700px){main{gap:.4em;padding:.4em 14px}header{padding:.4em 14px .3em}footer{padding:.35em 14px}.tiles li{padding:.4em .3em}.b{min-height:36px}}
+.rows .num{font-size:1.22em;white-space:nowrap;user-select:all;-webkit-user-select:all}
+.rows .num i{all:unset;color:#b3122b}
+.rows small{display:block;font-size:.8em;font-weight:600;color:#b3122b;white-space:nowrap}
+.cp{border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:10px;font-family:inherit;font-weight:700;font-size:.92em;line-height:1.2;padding:.6em .9em .5em;cursor:pointer;white-space:nowrap}
+.cp:hover{background:#eef2fb}
+.duo.m{grid-template-columns:1fr 1fr 1fr;gap:7px}.duo.m .b{font-size:1em;padding:3px 4px;line-height:1.15}.duo.m .b svg{margin-right:.25em}
+.alt{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:15px;line-height:1.45;text-align:center}
+.alt a{color:#116832;font-weight:700;white-space:nowrap}
+.alt2{text-wrap:balance;font-size:.95em;line-height:1.35;text-align:center;color:var(--ink)}.alt2 a{color:#116832;font-weight:700;white-space:nowrap}
+.place{display:block;font-size:.92em;line-height:1.25}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 [hidden]{display:none!important}
-@media(min-width:820px){main{grid-template-columns:400px 1fr;gap:44px;align-items:start}.info{padding-top:32px}}
+@media(min-width:900px){
+  .d{display:inline}.m{display:none!important}
+  main{max-width:1200px;padding:1.4em 24px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:repeat(5,auto);column-gap:48px;row-gap:1.35em;align-content:center}
+  .pay{grid-column:1;grid-row:1/6;grid-template-columns:1fr;width:calc(var(--b)*19);padding:14px 18px 16px;align-self:center;gap:8px}
+  .qr{width:100%}
+  .head,.work,.check,.steps,.bank{grid-column:2}
+  .work{grid-row:2}.work h3{text-align:left;font-size:1.2em}
+  .head{text-align:left;grid-row:1}.head h2{font-size:2.15em}.head p{font-size:1.1em}
+  .tiles{grid-template-columns:repeat(5,1fr);gap:12px}
+  .tiles li,.tiles li:nth-child(n+4){grid-column:auto;padding:.85em .5em .75em;justify-content:flex-start}
+  .tiles b{font-size:2.15em}
+  header{position:relative}#lang{position:absolute;right:28px;top:50%;transform:translateY(-50%);font-size:15px;padding:6px 18px 5px}
+  .b.d{display:flex}.alt2.d{display:block}
+  .rec{align-items:center}.rec .panel{max-width:460px;border-radius:22px;padding:24px 26px}
+  .steps,.steps.open{grid-row:3;position:static;display:block;background:none;z-index:auto}
+  .steps .panel{max-width:none;padding:0;background:none;border-radius:0;font-size:1em;overflow:visible}
+  .ok{display:none}
+  .bank,.bank.open{grid-row:4;position:static;display:block;background:none;z-index:auto}
+  .bank .panel{max-width:none;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:.7em 1em;font-size:1em;overflow:visible}
+  .bank h3{font-size:1.2em;margin-bottom:.35em}
+  .rows{gap:.2em 1.2em;margin:0}.rows dd.w{font-size:1em}.rows small{display:inline;margin-left:.8em;font-size:.72em}
+  .cp{padding:.25em .9em .15em}
+  .steps h3{font-size:1.2em;margin-bottom:.5em}
+  .panel ol{position:relative;padding-right:calc(var(--b)*19)}
+  .panel li{margin:0 0 .5em;gap:10px;align-items:center}
+  .panel li>div{white-space:nowrap}
+  .panel i{width:1.6em;height:1.6em;font-size:.88em;line-height:1.6em}
+  .apps{position:absolute;right:0;top:0;width:calc(var(--b)*17.5);gap:.45em;margin:0}.apps span{padding:.35em .9em}
+  .check{grid-row:5;text-align:left;padding:.65em .9em}
+}
+@media(min-width:900px) and (max-height:780px){
+  .pay{padding:8px 16px 9px;gap:3px;width:calc(var(--b)*19.6)}.qr{width:88%;margin:0 auto}.act{gap:4px}.act .b{min-height:33px;padding:2px 6px}.act .link{padding:1px 5px}.act .upi{padding:.3em 2px}.alt2{font-size:.92em;line-height:1.25}main{padding-top:.8em;padding-bottom:.8em}
+}
+@media(min-width:1200px){
+  /* steps on the left, bank account on the right, so the page still fits a laptop screen */
+  main{max-width:1780px;grid-template-columns:auto minmax(0,1fr) max-content;grid-template-rows:repeat(4,auto);column-gap:36px}
+  .pay{grid-row:1/5}
+  .head,.work,.check{grid-column:2/4}
+  .steps,.steps.open{grid-column:2;grid-row:3}
+  .bank,.bank.open{grid-column:3;grid-row:3}
+  .check{grid-row:4}
+  .panel ol{padding-right:0}
+  .steps li:nth-child(2){align-items:flex-start}
+  .apps{position:static;width:auto;grid-template-columns:repeat(3,auto);justify-content:start;margin-top:.3em}
+  .apps span{display:block;line-height:1.25;padding:.4em .9em .3em}.apps b{display:block}
+  .bank .nb{display:block}.rows dd .nb{line-height:1.25}
+}
 </style>
 </head>
 <body>
 <header>
-  <h1>மஸ்ஜிதுர் ரஹீம் ஜும்ஆ பள்ளிவாசல்</h1>
-  <p>மதரஸத்துந் நூர் அரபி மதரஸா, மேலப்பாளையம்</p>
-  <p class="en" lang="en">Masjidur Raheem Jummah Pallivasal &amp; Madrasathun Noor, Melapalayam, Tirunelveli</p>
+  <h1 class="one" data-en="Masjidur Raheem Jummah Pallivasal">மஸ்ஜிதுர் ரஹீம் ஜும்ஆ பள்ளிவாசல்</h1>
+  <div class="sub"><p><span data-en="Madrasathun Noor Arabic Madrasa">மதரஸத்துந் நூர் அரபி மதரஸா</span><span class="d" data-en=", Thaai Nagar, Melapalayam">, தாய் நகர், மேலப்பாளையம்</span><span class="m place" data-en="Thaai Nagar, Melapalayam">தாய் நகர், மேலப்பாளையம்</span></p>
+  <button id="lang" type="button" lang="en">English</button></div>
 </header>
 <main>
-  <section class="pay" aria-labelledby="give">
-    <span class="ribbon" id="give">நன்கொடை அளிக்க</span>
-    <img class="qr" id="qr" alt="பள்ளிவாசலின் UPI QR குறியீடு" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtoAAALaAQAAAAAnlcmeAAAG2ElEQVR42u2dQY7bMAxFieYAPpKvriP5AAbUiS2Rn/KsCnrVl0U6aZK3CPBBUvokrb/3aAYcOHDgwIEDBw4cOHDgwIH/Brfx+Pz8ffz8u3//b//+Zdt49+ej8w3bzu/LT79e9na9/D5d37X5ud7+2IsP4MD/B/hQ6KWofnxuvYVCp2C/8vt5ugR7f65PrU6ZXt+Yb6BQ4MBLFXoJ8bjC4jmCdrvUeOvyK8QZUkODt4jbRbm++32yCK785sCBVyt0pLAzrY2PXDnwndseIxse+r3fmDJFocCBv6nQqcERNO1Sbe9RZN66HBntiLCR5aJQ4MBfrEPv//MEd2SvXqXeper8SMTV+6lThwIH/opCxyPC5z8+TRAKBQ68UKHxGNqyqDT9uGhGyTut7X7R0uXMN1/l8JsDB15Yh+pZ0CxL41I0AqSXpelSNErVDwoFDvyFOjROe+IqNC5A24yc94XMXX1uU5zN9AiJLBc48No61O9YwqJwBchIhFv+XlSf5naifT4RQ4EDf6MOPaf8QpJuUZDs1cwNDO71cyegVKn85sCBV8VQPx+aL5cEV6x/+3K2dISdNy5KUShw4IUKDXGamoP0jNb/amLOVU/guCMNry6/OXDgdVnucp05U9hPNsif/q6bGuKJs1zgwF+JofvzuEguUPauZ0FxhLRUqXeC24ihwIG/oVC5Xmk2guEdEe9rGL+QsdWncHr3KHUocOCv1aEtjouOh3dBNegm3sh8R2478mIUChx4vULdJjSd89OJcIszKtLZRzpy29lROr1HKBQ48GqFbl1cQ5HvSkN3TwZ5+Yheivakbn5z4MDrFDpfjqlDkduqS95HoTT7JEt9H1emRn8ocOAvKNRbsWf1OSaEmd6MpmFF4yNxKyMGQmIocOCVCt0PbS0ThYqlb0uVZvPb0j13qVGHAgderdBp7gsNmoWBYWS+Zjpv01JHi5wDN2IocODlCu16xSmuvybhM3y5c0BuHoVCHQoc+Gsx1EwHE/l9SpgQlm5tD59qRYrOFxQKHHihQtucqBl6i2l+6v9bZoVtp/jqI5CS5QIHXntSFImrv5GnKNhiAjRxEvmAa7HUo1DgwCuzXPX16WoIb1yJo12dgrLctpxqDEShwIGXZblmy5yiEUgjfG49PcXRkFyP4ikCDvytLHc8Nt1uNt1FZjqC3ixdhc4r0/vBnCLgwF+JoVFLpsVmp0XQDCeR7mhJuyCoQ4EDr4+h0rPixqKHuyg1o/WerkdXXz0KBQ68UqEeQ6OqlEbPWMpyfPpiJxpfixhqKBQ48DeyXJepzC7y+lJ2n7UQ8dTvUsiiUODAS2OoVJ+3ytJU+WwHlNFh6ljIKyRQKHDglQo94ow2oqn2gsqUa20cTQodAHpbgAOvrkO3GKvZu0y/3cWwm1ecTetumlOkJS0KBQ68sg6VpQ4tslwLc+5payKcvbpzFgN1KHDgxQrtXWcSqWk+ktlY1OJveAva8mEUChx4bZbrD18uaCaDq0+ZQy91aNvUomCWFwOjUODAKxW6/9IfajP9lb0Pe3YhxQzsHec8cOCvKDSmI8QbbdN811ZPwvFYv52+gUKBA6+MoXEy64JNO83SMZC76WOYdTh0OSkCDrxYobIsKbaBjhK0S+R8LhZddo/GBhcUChx4bZarmx3yxISIobEwVOKvtJW6uR6FAgdeGEO722r3ZRVazD6xNHkzLxbVWMs0TuDA62OoroYYMj0ea0J10rz3cjf5Kxet/ObAgRcpNGy1c/ym6T40szg4SkMA05yiZnkSIL85cOA1CrWpQekAjbOgPXy5Ml9+WeMS4zxRKHDg5QrVPWcj1Y1ubR/JufeepiiYpUUtm/p3UShw4EUKlU6VWGKmmW8e8xdDUZZ61fT0CIUCB14aQ2XDoH3kAiX6Q0V++fJFm9bY2wIceH0MNVMj7qbXo9KuIgMZDp1oPfLiGCyGQoEDL1boapC356hcGXAtFenxmKWCQoEDL81yY/lDTw4/bQO13OQd/d2xsHvzo10UChx4YQxtvxnf5WT2lIW/sfZsCnYx9tIfChx4dZa7zPpLsTGOi9K83Mc6UTna5aQIOPDKLFd0OevLOXhem1keYdZH5e4H3WfAgb9Yh8ZETfcuRB9a7B+cGowxDNJRyt4W4MBfUuj0204T0SlNL2rO9UrTRfzsKOW2BTjw1xS6h8HWzHTc/DqR3tJMInuqG4UCB14fQ70i9buTdO2pzduh2uUaFYUCB/5OHSrXJiHEK6MdQVP7SFMirCPoUShw4KUK9cgZQ8R00nwcIcXli6e6lsfSe5MoCgUOvEih7zwacODAgQMHDhw4cODAgQMHvsD/ArarhdkOIG91AAAAAElFTkSuQmCC">
-    <p class="name" lang="en">MASJIDHUR RAHEEM JUMMA PALLIVASAL JAMAATH MELAPALA</p>
-    <p class="upi" id="upi" translate="no">masj8903225@barodampay</p>
-    <div class="btns">
-      <button class="b main" id="copy" type="button">UPI ID-ஐ நகலெடுக்க (Copy)</button>
-      <a class="b" id="pay" hidden href="upi://pay?pa=masj8903225@barodampay&amp;pn=MASJIDHUR%20RAHEEM%20JUMMA%20PALLIVASAL%20JAMAATH%20MELAPALA&amp;cu=INR">UPI செயலியில் திறக்க (Pay)</a>
-      <a class="b" id="save" download="masjid-upi-qr.png" href="#">QR சேமிக்க (Save QR)</a>
-    </div>
-    <p class="msg" id="msg" role="status"></p>
+  <section class="head">
+    <h2 class="one" data-en="Support our Masjid &amp; Madrasa">பள்ளிவாசல் &amp; மதரஸா வளர்ச்சிக்கு உதவுங்கள்</h2>
+    <p class="one"><span class="d" data-en="Your donation goes directly to the masjid&#x27;s Bank of Baroda account.">உங்கள் நன்கொடை நேரடியாகப் பள்ளிவாசலின் Bank of Baroda கணக்கிற்குச் செல்லும்.</span><span class="m" data-en="Goes directly to the masjid&#x27;s Bank of Baroda account">பள்ளிவாசலின் Bank of Baroda கணக்கிற்கே செல்லும்</span></p>
   </section>
 
-  <div class="info">
-    <section>
-      <h2>பள்ளிவாசல் &amp; மதரஸா வளர்ச்சிக்கு உதவுங்கள்</h2>
-      <p>உங்கள் நன்கொடை நேரடியாகப் பள்ளிவாசலின் Bank of Baroda கணக்கிற்குச் செல்லும்.</p>
-      <p class="en" lang="en">Your donation supports the masjid and its madrasa, and goes directly to the masjid's Bank of Baroda account.</p>
-    </section>
-    <section>
-      <h2>எப்படி அனுப்புவது?</h2>
-      <ol>
-        <li>UPI ID-ஐ நகலெடுக்கவும், அல்லது QR-ஐ ஸ்கேன் செய்யவும்.</li>
-        <li>Google Pay, PhonePe, Paytm போன்ற உங்கள் UPI செயலியைத் திறக்கவும்.</li>
-        <li>UPI ID-ஐ ஒட்டி (Paste), தொகையை உள்ளிட்டு அனுப்பவும்.</li>
-      </ol>
-      <p class="en" lang="en">Copy the UPI ID or scan the QR, open any UPI app, enter the amount and pay.</p>
-    </section>
-    <section class="check">
-      <h2>அனுப்பும் முன் சரிபார்க்கவும்</h2>
-      <p>செயலியில் <strong lang="en">MASJIDHUR RAHEEM JUMMA PALLIVASAL</strong> என்ற பெயர் தோன்ற வேண்டும். வேறு பெயர் வந்தால் பணம் அனுப்ப வேண்டாம்.</p>
-      <p>தற்போது இந்தியாவில் உள்ளவர்களிடமிருந்து மட்டுமே நன்கொடை பெறப்படுகிறது.</p>
-      <p class="en" lang="en">Check that this name appears before you pay. We currently accept donations from donors in India only.</p>
-    </section>
-    <section>
-      <h2>எமது மதரஸாவின் பணிகள்</h2>
-      <ul>
-        <li>காலை &amp; மாலை மக்தப் மதரஸா: 100க்கும் மேற்பட்ட மாணவ மாணவிகள்</li>
-        <li>ஹிஃப்ழு பிரிவு: 20 மாணவர்கள், 15 மாணவிகள்</li>
-        <li>பெண்கள் மதரஸா: சுமார் 50 மாணவிகள்</li>
-        <li>டேனியல் காலனி கிளை மதரஸா: 25 மாணவ மாணவிகள்</li>
-        <li>இலவச மருத்துவ முகாம், டியூஷன் சென்டர்</li>
-      </ul>
-    </section>
+  <section class="pay" aria-label="நன்கொடை அளிக்க">
+    <img class="qr" id="qr" alt="பள்ளிவாசலின் UPI QR குறியீடு" src="data:image/png;base64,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">
+    <div class="act">
+      <p class="upi one" id="upi" translate="no">masj8903225@barodampay</p>
+      <button class="b main" id="copy" type="button" data-en="Copy UPI ID">UPI ID Copy செய்ய</button>
+      <a class="b" id="pay" hidden href="upi://pay?pa=masj8903225@barodampay&amp;pn=MASJIDHUR%20RAHEEM%20JUMMA%20PALLIVASAL%20JAMAATH%20MELAPALA&amp;cu=INR" data-en="Open UPI app">UPI App திறக்க</a>
+      <a class="link" id="save" download="masjid-upi-qr.png" href="#" data-en="Save QR">QR சேமிக்க (Save)</a>
+      <button class="b wa d rbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6"/></svg><span data-en="Click here to get a receipt">ரசீது பெற <span class="nb">இங்கே Click செய்யவும்</span></span></button>
+      <p class="alt2 d" id="alt2" hidden><span data-en="Or send the transaction details to this WhatsApp number">அல்லது இந்த WhatsApp எண்ணிற்கு</span> <a id="wano2" rel="noopener"></a> <span data-en="to get a receipt.">பரிவர்த்தனை விவரத்தை அனுப்பி ரசீது பெற்றுக் கொள்ளலாம்.</span></p>
+      <span class="sr" id="msg" role="status"></span>
+    </div>
+  </section>
+
+  <section class="work">
+  <h3 data-en="Our madrasa&#x27;s work">எமது மதரஸாவின் பணிகள்</h3>
+  <ul class="tiles">
+    <li class="c1"><b>100+</b><span data-en="Morning &amp; evening maktab">காலை &amp; மாலை மக்தப்</span><span class="d" data-en=" students"> மாணவர்கள்</span></li>
+    <li class="c2"><b>20 + 15</b><span data-en="Hifz: boys + girls">ஹிஃப்ழு மாணவர் + மாணவிகள்</span></li>
+    <li class="c3"><b data-en="About 50">சுமார் 50</b><span data-en="Women’s madrasa students">பெண்கள் மதரஸா மாணவிகள்</span></li>
+    <li class="c4"><b>25</b><span data-en="Daniel Colony branch students">டேனியல் காலனி கிளை மாணவர்கள்</span></li>
+    <li class="c5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span data-en="Free medical camp, tuition centre">இலவச மருத்துவ முகாம், டியூஷன் சென்டர்</span></li>
+  </ul>
+  </section>
+
+  <section class="check">
+    <p><svg viewBox="0 0 24 24" role="img" aria-label="Warning" style="width:1.1em;height:1.1em;vertical-align:-.17em;fill:none;stroke:#d0021b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M12 3 1.8 21h20.4zM12 9.5v5.2M12 17.9v.1"/></svg> <span class="d" data-en="Your app must show the name ">செயலியில் </span><strong lang="en"><span class="nb">MASJIDHUR RAHEEM JUMMA PALLIVASAL</span> <span class="nb">JAMAATH MELAPALA</span></strong><span class="d" data-en="."> என்ற பெயர் வர வேண்டும்.</span></p>
+    <p class="one"><span class="m" data-en="Pay only if this name appears.">இந்தப் பெயர் வந்தால் மட்டும் பணம் அனுப்பவும்.</span><span class="d" data-en="If a different name appears, do not pay.">வேறு பெயர் வந்தால் பணம் அனுப்ப வேண்டாம்.</span></p>
+  </section>
+
+  <div class="duo m">
+    <button class="b" id="bopen" type="button" data-en="Bank account">வங்கிக் கணக்கு</button>
+    <button class="b" id="open" type="button" data-en="How to pay">எப்படி அனுப்புவது?</button>
+    <button class="b wa rbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6"/></svg><span data-en="Get receipt">ரசீது பெற</span></button>
   </div>
+
+  <section class="how steps" id="how" aria-labelledby="how-t">
+    <div class="panel">
+      <p class="ok" id="ok" hidden data-en="✓ UPI ID copied">✓ UPI ID Copy ஆகிவிட்டது</p>
+      <h3 id="how-t" data-en="How to pay">எப்படி அனுப்புவது?</h3>
+      <ol>
+        <li><i>1</i><div data-en="Scan the QR, or copy the UPI ID.">QR-ஐ ஸ்கேன் செய்யவும், அல்லது <span class="nb">UPI ID-ஐ</span> Copy செய்யவும்.</div></li>
+        <li><i>2</i><div><span data-en="If you copied it, tap this in your app:">Copy செய்தால், செயலியில் இதை அழுத்தவும்:</span>
+          <div class="apps" lang="en"><span><b>Google Pay</b>Pay anyone</span><span><b>PhonePe</b>To Bank/UPI ID</span><span><b>Paytm</b>To UPI ID</span></div></div></li>
+        <li><i>3</i><div data-en="Paste the UPI ID where it asks for a phone number.">ஃபோன் எண் கேட்கும் இடத்தில் <span class="nb">UPI ID-ஐ</span> Paste செய்யவும்.</div></li>
+        <li><i>4</i><div data-en="Check the name, enter the amount and pay.">பெயரைச் சரிபார்த்து, தொகையை உள்ளிட்டு அனுப்பவும்.</div></li>
+      </ol>
+      <button class="b main m" id="close" type="button" data-en="OK">சரி</button>
+    </div>
+  </section>
+
+  <section class="how bank" id="bank" aria-labelledby="bank-t">
+    <div class="panel">
+      <h3 id="bank-t" data-en="Send to the bank account">வங்கிக் கணக்கிற்கு அனுப்ப</h3>
+      <dl class="rows">
+        <dt lang="en">A/c Name</dt><dd class="w" lang="en" translate="no"><span class="nb">MASJIDHUR RAHEEM JUMMA PALLIVASAL</span> <span class="nb">JAMAATH MELAPALA</span></dd>
+        <dt lang="en">A/c No.</dt><dd lang="en" translate="no"><span class="num" id="acno">24300200000225</span></dd><dd><button class="cp" type="button" data-for="acno">Copy</button></dd>
+        <dt lang="en">IFSC Code</dt><dd lang="en" translate="no"><span class="num" id="ifsc">BARB<i>0</i>TIRUNE</span><small data-en="5th character is zero">5-வது எழுத்து பூஜ்ஜியம் (Zero)</small></dd><dd><button class="cp" type="button" data-for="ifsc">Copy</button></dd>
+        <dt lang="en">Bank</dt><dd class="w" lang="en" translate="no">Bank of Baroda, Tirunelveli Main Branch, Tirunelveli</dd>
+      </dl>
+      <button class="b main m" id="bclose" type="button" data-en="OK">சரி</button>
+    </div>
+  </section>
+
+  <section class="how rec" id="rec" role="dialog" aria-modal="true" aria-labelledby="rec-t">
+    <form class="panel" id="rf" novalidate>
+      <h3 id="rec-t" data-en="Get a donation receipt">நன்கொடை ரசீது பெற</h3>
+      <p class="note" data-en="Fill this in after you pay. We check the bank account, then send your receipt on WhatsApp.">பணம் அனுப்பிய பிறகு இதை நிரப்பவும். வங்கிக் கணக்கில் சரிபார்த்த பின், WhatsApp-ல் ரசீது அனுப்பப்படும்.</p>
+      <label class="f"><span data-en="Your name">உங்கள் பெயர்</span><input id="r-name" type="text" autocomplete="name" maxlength="80"></label>
+      <div class="pair">
+        <label class="f"><span data-en="Amount (₹)">தொகை (₹)</span><input id="r-amt" type="text" inputmode="numeric" autocomplete="off" maxlength="12"></label>
+        <label class="f"><span data-en="Payment date">அனுப்பிய தேதி</span><input id="r-date" type="date"></label>
+      </div>
+      <label class="f"><span data-en="UPI Transaction ID / UTR number">UPI Transaction ID / UTR எண்</span><input id="r-utr" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"><small data-en="You can find it in the payment details in your app.">பணம் அனுப்பிய விவரத்தில் (Payment details) இருக்கும்.</small></label>
+      <p class="err" id="r-err" role="alert" hidden></p>
+      <div class="duo"><button class="b" id="r-x" type="button" data-en="Go back">பின் செல்ல</button><button class="b wa" type="submit" data-en="Send on WhatsApp">WhatsApp-ல் அனுப்ப</button></div>
+      <p class="alt" id="alt" hidden><span data-en="Or send the transaction details to this WhatsApp number to get a receipt:">அல்லது இந்த WhatsApp எண்ணிற்கு பரிவர்த்தனை விவரத்தை அனுப்பி ரசீது பெற்றுக் கொள்ளலாம்:</span> <a id="wano" rel="noopener"></a></p>
+    </form>
+  </section>
 </main>
 <footer>
-  <p>18, தாய்நகர் மேலத் தெரு, ரெட்டியார்பட்டி ரோடு, மேலப்பாளையம், திருநெல்வேலி - 627005</p>
-  <p>சங்கப் பதிவு எண்: 40/2023 | வக்ஃப் பதிவு எண்: 495/2015</p>
-  <p><a href="https://www.youtube.com/@ThaaiNagarMasjidurRaheemJummah" rel="noopener">எங்கள் YouTube சேனல்</a></p>
-  <p>ஜஸாகல்லாஹு கைரன்</p>
+  <p data-en="18, Thaai Nagar Mela Theru, Reddiyarpatti Road, Melapalayam, Tirunelveli - 627005">18, தாய்நகர் மேலத் தெரு, ரெட்டியார்பட்டி ரோடு, மேலப்பாளையம், திருநெல்வேலி - 627005</p>
+  <p class="one"><span data-en="Society Reg: 40/2023">சங்கப் பதிவு: 40/2023</span> &nbsp;|&nbsp; <span data-en="Waqf: 495/2015">வக்ஃப்: 495/2015</span> &nbsp;|&nbsp; <a href="https://www.youtube.com/@ThaaiNagarMasjidurRaheemJummah" rel="noopener">YouTube</a></p>
 </footer>
 <script>
+/* பள்ளிவாசலின் WhatsApp எண்: PUT THE MASJID'S WHATSAPP NUMBER BETWEEN THE QUOTES.
+   Country code 91 first, digits only, no + and no spaces. Example: '919876543210' */
+var WHATSAPP_NUMBER = '918903594074';
+</script>
+<script>
 (function(){
-  var $=function(i){return document.getElementById(i)},id=$('upi').textContent.trim(),t;
+  var $=function(i){return document.getElementById(i)},root=document.documentElement,id=$('upi').textContent.trim(),copy=$('copy'),how=$('how'),t,lastW=0;
   $('save').href=$('qr').src;
   if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) $('pay').hidden=false;
-  function say(m){$('msg').textContent=m;clearTimeout(t);t=setTimeout(function(){$('msg').textContent=''},6000)}
-  function old(){
-    var a=document.createElement('textarea');a.value=id;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';
-    document.body.appendChild(a);a.select();a.setSelectionRange(0,id.length);
+
+  /* Largest text that fits the screen, then each .one line shrinks only if it is too wide */
+  function fit(){
+    var w=window.innerWidth,h=window.innerHeight,wide=w>=900,max=wide?20:Math.min(18,w/25),min=wide?13:12,b,lines=document.querySelectorAll('.one'),ol=document.querySelector('.steps ol');
+    lastW=w;
+    for(b=max;b>=min;b-=.25){
+      root.style.setProperty('--b',b+'px');
+      lines.forEach(function(e){e.style.fontSize='';e.style.whiteSpace=''});
+      lines.forEach(function(e){
+        var s=parseFloat(getComputedStyle(e).fontSize),k=e.clientWidth/e.scrollWidth;
+        if(k<1){s=Math.max(11,Math.floor(s*k*10)/10-.1);e.style.fontSize=s+'px';if(e.scrollWidth>e.clientWidth+1)e.style.whiteSpace='normal'}
+      });
+      if(document.body.scrollHeight<=h&&root.scrollWidth<=w&&ol.scrollWidth<=ol.clientWidth+1)break;
+    }
+  }
+  /* Language: Tamil first; the button switches everything and the choice is remembered */
+  var en=false,trs=[].slice.call(document.querySelectorAll('[data-en]')),title=document.title;
+  trs.forEach(function(e){e._ta=e.innerHTML});
+  function L(ta,e){return en?e:ta}
+  function setLang(v){
+    en=v;clearTimeout(t);root.lang=en?'en':'ta';
+    trs.forEach(function(e){if(en)e.textContent=e.getAttribute('data-en');else e.innerHTML=e._ta});
+    document.title=L(title,'Donate | Masjidur Raheem Jummah Pallivasal & Madrasathun Noor, Melapalayam');
+    $('qr').alt=L('பள்ளிவாசலின் UPI QR குறியீடு','UPI QR code of the masjid');
+    $('lang').textContent=L('English','தமிழ்');$('lang').lang=L('en','ta');$('r-err').hidden=true}
+  try{var q=/[?&]lang=(en|ta)/.exec(location.search);setLang((q?q[1]:localStorage.getItem('lang'))==='en')}catch(e){setLang(false)}
+  $('lang').addEventListener('click',function(){setLang(!en);try{localStorage.setItem('lang',en?'en':'ta')}catch(e){}fit()});
+
+  fit();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fit);
+  window.addEventListener('load',fit);
+  window.addEventListener('resize',function(){if(window.innerWidth!==lastW||window.innerWidth>=900)fit()});
+
+  function show(copied){$('ok').hidden=!copied;if(window.innerWidth<900){how.classList.add('open');$('close').focus()}}
+  function hide(){if(how.classList.contains('open')){how.classList.remove('open');copy.focus()}}
+  $('open').addEventListener('click',function(){show(false)});
+  $('close').addEventListener('click',hide);
+  how.addEventListener('click',function(e){if(e.target===how)hide()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
+
+  /* Bank details panel (phones) and its copy buttons */
+  var bank=$('bank');
+  function bankHide(){if(bank.classList.contains('open')){bank.classList.remove('open');$('bopen').focus()}}
+  $('bopen').addEventListener('click',function(){bank.classList.add('open');$('bclose').focus()});
+  $('bclose').addEventListener('click',bankHide);
+  bank.addEventListener('click',function(e){if(e.target===bank)bankHide()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')bankHide()});
+  document.querySelectorAll('.cp').forEach(function(x){x.addEventListener('click',function(){
+    var v=$(x.getAttribute('data-for')).textContent.trim();
+    function end(ok){x.textContent=ok?'Copied ✓':'✗';$('msg').textContent=ok?L('Copy ஆகிவிட்டது ✓','Copied ✓'):'';clearTimeout(x._t);x._t=setTimeout(function(){x.textContent='Copy';$('msg').textContent=''},3000)}
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(v).then(function(){end(true)},function(){end(old(v))});
+    else end(old(v))})});
+  if(/^91\d{10}$/.test(WHATSAPP_NUMBER)){['wano','wano2'].forEach(function(i){$(i).textContent=WHATSAPP_NUMBER.slice(2,7)+' '+WHATSAPP_NUMBER.slice(7);$(i).href='https://wa.me/'+WHATSAPP_NUMBER});$('alt').hidden=$('alt2').hidden=false;fit()}
+
+  /* Receipt form: nothing is stored here, it only writes the WhatsApp message */
+  var rec=$('rec'),from;
+  function iso(d){return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+  function recHide(){if(rec.classList.contains('open')){rec.classList.remove('open');if(from)from.focus()}}
+  document.querySelectorAll('.rbtn').forEach(function(x){x.addEventListener('click',function(){
+    from=x;var n=iso(new Date());$('r-date').max=n;if(!$('r-date').value)$('r-date').value=n;$('r-err').hidden=true;rec.classList.add('open');$('r-name').focus()})});
+  $('r-x').addEventListener('click',recHide);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')recHide()});
+  $('rf').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=$('r-name').value.trim().replace(/\s+/g,' '),amt=$('r-amt').value.replace(/[,\s₹]/g,''),utr=$('r-utr').value.replace(/\s/g,''),dt=$('r-date').value,bad=null;
+    function check(el,ok,m){el.setAttribute('aria-invalid',ok?'false':'true');if(!ok&&!bad)bad=[el,m]}
+    check($('r-name'),name.length>1,L('உங்கள் பெயரை எழுதவும்.','Please enter your name.'));
+    check($('r-amt'),/^\d+(\.\d{1,2})?$/.test(amt)&&+amt>0,L('தொகையை எண்களில் எழுதவும்.','Please enter the amount in numbers.'));
+    check($('r-date'),!!dt&&dt<=iso(new Date()),L('பணம் அனுப்பிய தேதியைத் தேர்வு செய்யவும்.','Please choose the date you paid.'));
+    check($('r-utr'),/^[A-Za-z0-9]{8,35}$/.test(utr),L('UPI Transaction ID / UTR எண்ணைச் சரியாக எழுதவும்.','Please check the UPI Transaction ID / UTR number.'));
+    if(!bad&&!/^\d{11,15}$/.test(WHATSAPP_NUMBER))bad=[$('r-name'),L('பள்ளிவாசலின் WhatsApp எண் இன்னும் சேர்க்கப்படவில்லை.','The masjid WhatsApp number has not been added yet.')];
+    $('r-err').hidden=!bad;
+    if(bad){$('r-err').textContent=bad[1];bad[0].focus();return}
+    var text=L('அஸ்ஸலாமு அலைக்கும்\nநன்கொடை ரசீது வேண்டும்.\n\nபெயர்: ','Assalamu Alaikum\nI need a donation receipt.\n\nName: ')+name+L('\nதொகை: ₹','\nAmount: ₹')+Number(amt).toLocaleString('en-IN')+L('\nதேதி: ','\nDate: ')+dt.split('-').reverse().join('-')+'\nUPI Transaction ID / UTR: '+utr;
+    window.location.href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+  });
+
+  function old(v){v=v||id;
+    var a=document.createElement('textarea');a.value=v;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';
+    document.body.appendChild(a);a.select();a.setSelectionRange(0,v.length);
     var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
-  function done(ok){say(ok?'UPI ID நகலெடுக்கப்பட்டது ✓':'மேலே உள்ள UPI ID-ஐ அழுத்திப் பிடித்து நகலெடுக்கவும்')}
-  $('copy').addEventListener('click',function(){
+  function done(ok){
+    var m=ok?L('Copy ஆகிவிட்டது ✓','Copied ✓'):L('UPI ID-ஐ அழுத்திப் பிடிக்கவும்','Press and hold the UPI ID');
+    copy.textContent=m;$('msg').textContent=m;clearTimeout(t);t=setTimeout(function(){copy.textContent=L('UPI ID Copy செய்ய','Copy UPI ID');$('msg').textContent=''},4000);
+    if(ok)show(true)}
+  copy.addEventListener('click',function(){
     if(navigator.clipboard&&window.isSecureContext) navigator.clipboard.writeText(id).then(function(){done(true)},function(){done(old())});
     else done(old())});
 })();
