@@ -160,7 +160,6 @@ footer a{color:var(--gold)}
     <div class="act">
       <p class="upi one" id="upi" translate="no">masj8903225@barodampay</p>
       <button class="b main" id="copy" type="button" data-en="Copy UPI ID">UPI ID Copy செய்ய</button>
-      <a class="b" id="pay" hidden href="upi://pay?pa=masj8903225@barodampay&amp;pn=MASJIDHUR%20RAHEEM%20JUMMA%20PALLIVASAL%20JAMAATH%20MELAPALA&amp;cu=INR" data-en="Open UPI app">UPI App திறக்க</a>
       <a class="link" id="save" download="masjid-upi-qr.png" href="#" data-en="Save QR">QR சேமிக்க (Save)</a>
       <button class="b wa d rbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6"/></svg><span data-en="Click here to get a receipt">ரசீது பெற <span class="nb">இங்கே Click செய்யவும்</span></span></button>
       <p class="alt2 d" id="alt2" hidden><span data-en="Or send the transaction details to this WhatsApp number">அல்லது இந்த WhatsApp எண்ணிற்கு</span> <a id="wano2" rel="noopener"></a> <span data-en="to get a receipt.">பரிவர்த்தனை விவரத்தை அனுப்பி ரசீது பெற்றுக் கொள்ளலாம்.</span></p>
@@ -247,7 +246,6 @@ var WHATSAPP_NUMBER = '918903594074';
 (function(){
   var $=function(i){return document.getElementById(i)},root=document.documentElement,id=$('upi').textContent.trim(),copy=$('copy'),how=$('how'),t,lastW=0;
   $('save').href=$('qr').src;
-  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) $('pay').hidden=false;
 
   /* Largest text that fits the screen, then each .one line shrinks only if it is too wide */
   function fit(){
